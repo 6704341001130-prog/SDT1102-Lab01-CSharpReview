@@ -1,0 +1,32 @@
+{
+  "profiles": {
+    "Lab01_CSharpReview": {
+      "commandName": "Project"
+    },
+    "Test 1 - Total below 500": {
+      "commandName": "Project",
+      "commandLineArgs": "--input TestInputs\\case1_below500.txt",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Test 2 - Total equals 500": {
+      "commandName": "Project",
+      "commandLineArgs": "--input TestInputs\\case2_equal500.txt",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Test 3 - Total equals 1000": {
+      "commandName": "Project",
+      "commandLineArgs": "--input TestInputs\\case3_equal1000.txt",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Test 4 - Price not a number": {
+      "commandName": "Project",
+      "commandLineArgs": "--input TestInputs\\case4_price_not_number.txt",
+      "workingDirectory": "$(ProjectDir)"
+    },
+    "Test 5 - Quantity zero or negative": {
+      "commandName": "Project",
+      "commandLineArgs": "--input TestInputs\\case5_quantity_invalid.txt",
+      "workingDirectory": "$(ProjectDir)"
+    }
+  }
+}
